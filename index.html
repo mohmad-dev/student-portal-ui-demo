@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal UI Demo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="portal-shell" id="portalShell">
+    <!-- Fixed Top Header Bar -->
+    <header class="top-header" role="banner">
+      <div class="header-student-name" id="headerName">Demo Student</div>
+      <button
+        type="button"
+        class="menu-toggle-btn"
+        id="menuToggleBtn"
+        aria-label="Open side menu"
+        aria-expanded="false"
+        aria-controls="sideDrawer"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </header>
+
+    <!-- Backdrop for closing sidebar when clicking outside -->
+    <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+    <!-- Push Right-Side Drawer Menu (#003F15) -->
+    <aside class="side-drawer" id="sideDrawer" aria-label="Demo student menu" aria-hidden="true">
+      <div class="sidebar-avatar-wrap" data-icon="demoAvatar"></div>
+
+      <h2 class="sidebar-name" id="sidebarName">Demo Student</h2>
+
+      <div class="sidebar-meta">
+        <span id="sidebarFaculty">Computer Science (Demo)</span>
+        <span id="sidebarYear">Sample Level |</span>
+        <span id="sidebarId">000000000</span>
+      </div>
+
+      <hr class="sidebar-divider" />
+
+      <p class="sidebar-greeting" id="sidebarGreeting">Sample Greeting</p>
+      <p class="sidebar-welcome" id="sidebarWelcome">Welcome To The UI Demo</p>
+
+      <div class="sidebar-actions">
+        <button
+          type="button"
+          class="sidebar-action-btn"
+          id="logoutBtn"
+          aria-label="Sign out"
+          title="Sign out"
+        >
+          <span data-icon="powerIcon"></span>
+        </button>
+
+        <button
+          type="button"
+          class="sidebar-action-btn"
+          id="passwordBtn"
+          aria-label="Change password"
+          title="Change password"
+        >
+          <span data-icon="keyIcon"></span>
+        </button>
+
+        <button
+          type="button"
+          class="sidebar-action-btn"
+          id="langToggleBtn"
+          aria-label="Switch language"
+          title="Switch language"
+        >
+          <span class="lang-badge" id="langBadge">ع</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Scrollable Portal Content -->
+    <div class="page-wrapper">
+      <div class="demo-banner" role="note" dir="rtl">
+        UI Demo • نموذج تجريبي غير رسمي (بيانات وهمية)
+      </div>
+
+      <main class="page-content">
+        <!-- Logo & Title -->
+        <section class="brand-block">
+          <div class="demo-logo-wrap" data-icon="demoLogo"></div>
+          <h1 class="portal-title" id="portalTitle">Student Portal UI Demo</h1>
+        </section>
+
+        <!-- Sample Announcements -->
+        <section class="notice-section" aria-label="Sample announcements">
+          <a href="#quality-survey" class="quality-survey-link" dir="rtl" data-toast="استبيان تجريبي">
+            أستبيان الجودة (تجريبي)
+          </a>
+
+          <a href="#sample-notice" class="military-notice-link" dir="rtl" data-toast="تنبيه تجريبي">
+            تنويه تجريبي لعرض شكل الإعلانات المهمة<br />
+            داخل واجهة البوابة الدراسية؛ هذه بيانات<br />
+            وهمية لأغراض التصميم فقط وليست رسمية
+          </a>
+        </section>
+
+        <!-- Service Icons Grid -->
+        <section class="services-grid" aria-label="Student services">
+          <!-- Row 1 -->
+          <div class="service-row row-1">
+            <a href="#campus-feed" class="service-tile" data-toast="Campus Feed (Demo)">
+              <span class="tile-icon" data-icon="yammer"></span>
+              <span class="tile-label">Campus Feed</span>
+            </a>
+
+            <a href="#admission-application" class="service-tile" data-toast="Admission Application (Demo)">
+              <span class="tile-icon" data-icon="admission"></span>
+              <span class="tile-label">Admission Application</span>
+            </a>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="service-row row-2">
+            <a href="#study-time-table" class="service-tile" data-toast="Study Time Table (Demo)">
+              <span class="tile-icon" data-icon="studyTimeTable"></span>
+              <span class="tile-label visited">Study Time Table</span>
+            </a>
+
+            <a href="#academic-registration" class="service-tile" data-toast="Academic Registration (Demo)">
+              <span class="tile-icon has-soft-shadow" data-icon="gradPencil-1"></span>
+              <span class="tile-label">Academic Registration</span>
+            </a>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="service-row row-3">
+            <a href="#student-grades" class="service-tile" data-toast="Student Grades (Demo)">
+              <span class="tile-icon" data-icon="grades"></span>
+              <span class="tile-label visited">Student Grades</span>
+            </a>
+
+            <a href="#summer-reservation" class="service-tile" data-toast="Summer Reservation (Demo)">
+              <span class="tile-icon has-soft-shadow" data-icon="gradPencil-2"></span>
+              <span class="tile-label">Summer Reservation</span>
+            </a>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="service-row row-4">
+            <a href="#update-photo" class="service-tile" data-toast="تحديث بيانات الصورة الشخصية (تجريبي)">
+              <span class="tile-icon has-soft-shadow" data-icon="gradPencil-3"></span>
+              <span class="tile-label ar-label" dir="rtl">تحديث بيانات الصورة الشخصية</span>
+            </a>
+
+            <a href="#lms" class="service-tile" data-toast="LMS (Demo)">
+              <span class="tile-icon" data-icon="lms"></span>
+              <span class="tile-label visited">LMS</span>
+            </a>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="service-row row-5">
+            <a href="#fees-application" class="service-tile" data-toast="Fee's Application (Demo)">
+              <span class="tile-icon" data-icon="fees"></span>
+              <span class="tile-label visited">Fee's Application</span>
+            </a>
+
+            <a href="#attendance-report" class="service-tile" data-toast="Attendance Report (Demo)">
+              <span class="tile-icon" data-icon="attendance"></span>
+              <span class="tile-label">Attendance Report</span>
+            </a>
+
+            <a href="#absent-report" class="service-tile" data-toast="Absent Report (Demo)">
+              <span class="tile-icon" data-icon="absent"></span>
+              <span class="tile-label">Absent Report</span>
+            </a>
+          </div>
+
+          <!-- Row 6 -->
+          <div class="service-row row-6">
+            <a href="#email-system" class="service-tile" data-toast="E-mail System (Demo)">
+              <span class="tile-icon" data-icon="email"></span>
+              <span class="tile-label">University E-mail System</span>
+            </a>
+
+            <a href="#logfile" class="service-tile" data-toast="Logfile (Demo)">
+              <span class="tile-icon" data-icon="logfile-1"></span>
+              <span class="tile-label">Logfile</span>
+            </a>
+          </div>
+
+          <!-- Row 7 -->
+          <div class="service-row row-7">
+            <a href="#reservation" class="service-tile" data-toast="Reservation (Demo)">
+              <span class="tile-icon" data-icon="logfile-2"></span>
+              <span class="tile-label">Reservation</span>
+            </a>
+
+            <a href="#timetable-logfile" class="service-tile" data-toast="Timetable Logfile (Demo)">
+              <span class="tile-icon" data-icon="timetableLogfile"></span>
+              <span class="tile-label">Timetable Logfile</span>
+            </a>
+
+            <a href="#qr-scanner" class="service-tile" data-toast="QR scanner (Demo)">
+              <span class="tile-icon qr-icon" data-icon="demoQr"></span>
+              <span class="tile-label">QR scanner</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Bottom Sample Blue Arabic Notice -->
+        <section class="bottom-notice-wrap" aria-label="Sample footer notice">
+          <a href="#attendance-notice" class="attendance-notice-link" dir="rtl" data-toast="ملاحظة تجريبية">
+            <span class="att-line">هذا النموذج مخصص لتجربة وتطوير واجهة</span><br />
+            <span class="att-line">المستخدم فقط؛ جميع الأيقونات والنصوص</span><br />
+            <span class="att-line">والبيانات المعروضة هنا تجريبية ولا تمثل</span><br />
+            <span class="att-line">أي جهة أو بوابة جامعية رسمية.</span>
+          </a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="portal-footer">
+          <div>Student Portal UI Demo — Unofficial mock interface.</div>
+          <div>For design preview &amp; learning purposes only.</div>
+        </footer>
+      </main>
+    </div>
+
+    <!-- Lightweight feedback toast -->
+    <div class="portal-toast" id="portalToast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
