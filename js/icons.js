@@ -5,27 +5,32 @@
 window.PORTAL_ICONS = {
   /** Circular NUB Nahda University official-style portal logo */
   demoLogo: `
-    <svg viewBox="0 0 120 120" width="104" height="104" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NUB Nahda University Logo">
-      <circle cx="60" cy="60" r="60" fill="#1A3B6E"/>
-      <!-- NUB geometric architectural emblem -->
-      <g fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter">
-        <polyline points="26,35 44,21 60,33 76,21 94,35"/>
-        <line x1="22" y1="41" x2="98" y2="41" stroke-width="2.8"/>
-        <line x1="40" y1="26" x2="40" y2="41" stroke-width="2.4"/>
-        <line x1="60" y1="33" x2="60" y2="41" stroke-width="2.4"/>
-        <line x1="80" y1="26" x2="80" y2="41" stroke-width="2.4"/>
+    <svg viewBox="0 0 120 120" width="134" height="134" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NUB Nahda University Logo">
+      <circle cx="60" cy="60" r="60" fill="#1D4073"/>
+      <!-- NUB official-style central arch peak with stepped architectural wings -->
+      <g fill="none" stroke="#FFFFFF" stroke-linecap="square" stroke-linejoin="miter">
+        <!-- Central triangular arch -->
+        <polygon points="60,15 44,31 76,31" stroke-width="3.4"/>
+        <!-- Left & right stepped architectural blocks -->
+        <path d="M28,31 V24 H37 V27 H44" stroke-width="2.8"/>
+        <path d="M92,31 V24 H83 V27 H76" stroke-width="2.8"/>
+        <!-- Inner vertical pillars under stepped wings -->
+        <line x1="35" y1="24" x2="35" y2="31" stroke-width="2.2"/>
+        <line x1="85" y1="24" x2="85" y2="31" stroke-width="2.2"/>
+        <!-- Base horizontal bar -->
+        <line x1="25" y1="34.5" x2="95" y2="34.5" stroke-width="3.2"/>
       </g>
-      <text x="60" y="65" text-anchor="middle" fill="#FFFFFF"
+      <text x="60" y="61" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="26" font-weight="900" letter-spacing="1.6">NUB</text>
-      <line x1="22" y1="71" x2="98" y2="71" stroke="#FFFFFF" stroke-width="0.8" opacity="0.85"/>
-      <text x="60" y="81" text-anchor="middle" fill="#FFFFFF"
+            font-size="27" font-weight="900" letter-spacing="2">NUB</text>
+      <line x1="24" y1="68" x2="96" y2="68" stroke="#FFFFFF" stroke-width="0.9" opacity="0.85"/>
+      <text x="60" y="79" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="7.6" font-weight="700" letter-spacing="0.4">NAHDA UNIVERSITY</text>
-      <text x="60" y="89" text-anchor="middle" fill="#FFFFFF"
+            font-size="7.7" letter-spacing="0.3"><tspan font-weight="800">NAHDA</tspan> <tspan font-weight="400">UNIVERSITY</tspan></text>
+      <text x="60" y="88" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="5.5" font-weight="600" letter-spacing="1.1" opacity="0.9">IN BENI SUEF</text>
-      <text x="60" y="99" text-anchor="middle" fill="#FFFFFF"
+            font-size="5.6" font-weight="400" letter-spacing="2.4" opacity="0.88">IN BENI SUEF</text>
+      <text x="60" y="98" text-anchor="middle" fill="#FFFFFF"
             font-family="Tahoma, Arial, sans-serif"
             font-size="6.4" font-weight="700" direction="rtl">جامعة النهضة • بني سويف</text>
     </svg>
@@ -86,38 +91,33 @@ window.PORTAL_ICONS = {
     </svg>
   `,
 
-  /** 2. Admission Application — crimson red circle (#D11140) with diploma scroll & medal ribbon */
+  /** 2. Admission Application — crimson red circle (#C81038) with parchment scroll & medal ribbon */
   admission: `
     <svg viewBox="0 0 72 72" width="72" height="72" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <clipPath id="clip-admission"><circle cx="36" cy="36" r="36"/></clipPath>
       </defs>
       <g clip-path="url(#clip-admission)">
-        <circle cx="36" cy="36" r="36" fill="#D11140"/>
+        <circle cx="36" cy="36" r="36" fill="#C81038"/>
         <!-- Flat long shadow -->
-        <polygon points="28,22 48,22 72,46 72,72 44,72 22,50" fill="#9E0B30" opacity="0.55"/>
-        <!-- Scroll base -->
-        <rect x="25" y="21" width="23" height="27" rx="1.5" fill="#FFFFFF"/>
-        <path d="M25 21 H20 A3 3 0 0 0 17 24 V44 A3 3 0 0 0 20 47 H25 Z" fill="#F2F2F2" opacity="0"/>
-        <!-- Bottom rolled curl -->
-        <path d="M19 45 H53 A3.5 3.5 0 0 1 56.5 48.5 V49.5 A3.5 3.5 0 0 1 53 53 H22.5 A3.5 3.5 0 0 1 19 49.5 Z" fill="#FFFFFF"/>
-        <rect x="20" y="45" width="32" height="1.8" fill="#D11140" opacity="0.25"/>
-        <!-- Medal badge on left -->
-        <circle cx="24" cy="28" r="6" fill="#D11140"/>
-        <circle cx="24" cy="28" r="5" fill="#FFFFFF"/>
-        <circle cx="24" cy="28" r="2.7" fill="#D11140"/>
-        <!-- Ribbons under medal -->
-        <polygon points="21,32.5 21,42.5 24,39.5 27,42.5 27,32.5" fill="#FFFFFF"/>
-        <line x1="24" y1="33" x2="24" y2="39.5" stroke="#D11140" stroke-width="0.9" opacity="0.45"/>
+        <polygon points="30,21 53,21 72,40 72,72 44,72 19,47" fill="#940B29" opacity="0.58"/>
+        <!-- Top rolled lip extending right -->
+        <path d="M29,21 H52 A4,4 0 0 1 56,25 A2.5,2.5 0 0 1 53.5,27.5 H49 V24 H29 Z" fill="#FFFFFF"/>
+        <!-- Scroll body -->
+        <path d="M29,21 H48 V46 C48,50 45,52 41,52 H21 C18,52 16,50 16,47 H42 V24 H29 Z" fill="#FFFFFF"/>
+        <!-- Left ribbon badge -->
+        <circle cx="24" cy="27" r="4.8" fill="#FFFFFF"/>
+        <circle cx="24" cy="27" r="2.2" fill="#C81038"/>
+        <polygon points="21.2,32 21.2,41.5 24,39 26.8,41.5 26.8,32" fill="#FFFFFF"/>
         <!-- Text lines on scroll -->
-        <rect x="33" y="25" width="12" height="2.4" rx="1" fill="#D11140"/>
-        <rect x="33" y="29.8" width="12" height="2.2" rx="1" fill="#D11140"/>
-        <rect x="33" y="34.5" width="12" height="2.2" rx="1" fill="#D11140"/>
-        <rect x="33" y="39.2" width="9" height="2.2" rx="1" fill="#D11140"/>
-        <!-- Top scroll bar edge -->
-        <rect x="20" y="20" width="28" height="3.2" rx="1.6" fill="#FFFFFF"/>
-        <circle cx="24" cy="28" r="4.8" fill="#FFFFFF"/>
-        <circle cx="24" cy="28" r="2.5" fill="#D11140"/>
+        <rect x="31" y="25.5" width="12.5" height="2.4" rx="1" fill="#FFFFFF"/>
+        <rect x="31" y="30.5" width="12.5" height="2.4" rx="1" fill="#FFFFFF"/>
+        <rect x="31" y="35.5" width="10" height="2.4" rx="1" fill="#FFFFFF"/>
+        <!-- Cutout inner body to match crisp crimson background behind text lines -->
+        <rect x="29" y="24" width="16" height="19" fill="#C81038"/>
+        <rect x="31.5" y="26.5" width="11" height="2.3" rx="0.9" fill="#FFFFFF"/>
+        <rect x="31.5" y="31.2" width="11" height="2.3" rx="0.9" fill="#FFFFFF"/>
+        <rect x="31.5" y="35.9" width="8.5" height="2.3" rx="0.9" fill="#FFFFFF"/>
       </g>
     </svg>
   `,
