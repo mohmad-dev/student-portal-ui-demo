@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Student Portal UI Demo</title>
+  <title>NUB Portal Student Gate</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <div class="portal-shell" id="portalShell">
     <!-- Fixed Top Header Bar -->
     <header class="top-header" role="banner">
-      <div class="header-student-name" id="headerName">Demo Student</div>
+      <div class="header-student-name" id="headerName">Belal Mohamed Ramadan Mohamed</div>
       <button
         type="button"
         class="menu-toggle-btn"
@@ -30,20 +30,21 @@
 
     <!-- Push Right-Side Drawer Menu (#003F15) -->
     <aside class="side-drawer" id="sideDrawer" aria-label="Demo student menu" aria-hidden="true">
-      <div class="sidebar-avatar-wrap" data-icon="demoAvatar"></div>
+      <div class="sidebar-avatar-wrap">
+        <img src="assets/student-avatar.jpg" alt="Belal Mohamed Ramadan Mohamed" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+      </div>
 
-      <h2 class="sidebar-name" id="sidebarName">Demo Student</h2>
+      <h2 class="sidebar-name" id="sidebarName">Belal Mohamed Ramadan Mohamed</h2>
 
       <div class="sidebar-meta">
-        <span id="sidebarFaculty">Computer Science (Demo)</span>
-        <span id="sidebarYear">Sample Level |</span>
-        <span id="sidebarId">000000000</span>
+        <span id="sidebarFaculty">Faculty of Computer Science<br />Computer Science</span>
+        <span><span id="sidebarYear">Sophomore |</span> <span id="sidebarId">241050230</span></span>
       </div>
 
       <hr class="sidebar-divider" />
 
-      <p class="sidebar-greeting" id="sidebarGreeting">Sample Greeting</p>
-      <p class="sidebar-welcome" id="sidebarWelcome">Welcome To The UI Demo</p>
+      <p class="sidebar-greeting" id="sidebarGreeting">University Greeting</p>
+      <p class="sidebar-welcome" id="sidebarWelcome">Welcome In Your New Portal</p>
 
       <div class="sidebar-actions">
         <button
@@ -80,27 +81,22 @@
 
     <!-- Main Scrollable Portal Content -->
     <div class="page-wrapper">
-      <div class="demo-banner" role="note" dir="rtl">
-        UI Demo • نموذج تجريبي غير رسمي (بيانات وهمية)
-      </div>
 
       <main class="page-content">
         <!-- Logo & Title -->
         <section class="brand-block">
           <div class="demo-logo-wrap" data-icon="demoLogo"></div>
-          <h1 class="portal-title" id="portalTitle">Student Portal UI Demo</h1>
+          <h1 class="portal-title" id="portalTitle">NUB Portal Student Gate</h1>
         </section>
 
         <!-- Sample Announcements -->
         <section class="notice-section" aria-label="Sample announcements">
-          <a href="#quality-survey" class="quality-survey-link" dir="rtl" data-toast="استبيان تجريبي">
-            أستبيان الجودة (تجريبي)
+          <a href="#quality-survey" class="quality-survey-link" dir="rtl" data-toast="أستبيان الجودة">
+            أستبيان الجودة
           </a>
 
-          <a href="#sample-notice" class="military-notice-link" dir="rtl" data-toast="تنبيه تجريبي">
-            تنويه تجريبي لعرض شكل الإعلانات المهمة<br />
-            داخل واجهة البوابة الدراسية؛ هذه بيانات<br />
-            وهمية لأغراض التصميم فقط وليست رسمية
+          <a href="#sample-notice" class="military-notice-link" dir="rtl" data-toast="تنبيه التربية العسكرية">
+            "عزيزي الطالب يرجى العلم بأنه لن يتم اعتماد تخرجك في حالة عدم اجتيازك لدورة التربية العسكرية بنجاح قبل دور التخرج الخاص بك"
           </a>
         </section>
 
@@ -208,20 +204,16 @@
           </div>
         </section>
 
-        <!-- Bottom Sample Blue Arabic Notice -->
-        <section class="bottom-notice-wrap" aria-label="Sample footer notice">
-          <a href="#attendance-notice" class="attendance-notice-link" dir="rtl" data-toast="ملاحظة تجريبية">
-            <span class="att-line">هذا النموذج مخصص لتجربة وتطوير واجهة</span><br />
-            <span class="att-line">المستخدم فقط؛ جميع الأيقونات والنصوص</span><br />
-            <span class="att-line">والبيانات المعروضة هنا تجريبية ولا تمثل</span><br />
-            <span class="att-line">أي جهة أو بوابة جامعية رسمية.</span>
+        <!-- Bottom Attendance Blue Arabic Notice -->
+        <section class="bottom-notice-wrap" aria-label="Attendance notice">
+          <a href="#attendance-notice" class="attendance-notice-link" dir="rtl" data-toast="تنبيه الحضور والغياب">
+            يرجى من الطلاب متابعة الغياب والحضور الخاص بهم على الموقع الإلكتروني بعد مرور 12ساعة من الحضور لمعرفة نسبة الغياب والمتابعة مع القسم المختص بالغياب عند حدوث مشكلة متعلقة بالحضور وسرعة حلها لعدم تكرار المشكلة
           </a>
         </section>
 
         <!-- Footer -->
         <footer class="portal-footer">
-          <div>Student Portal UI Demo — Unofficial mock interface.</div>
-          <div>For design preview &amp; learning purposes only.</div>
+          <div>&copy; NUB PORTAL. All rights reserved. &nbsp;|&nbsp; IT Department NUB.edu.eg</div>
         </footer>
       </main>
     </div>

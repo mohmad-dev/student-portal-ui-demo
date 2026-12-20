@@ -90,21 +90,21 @@
     document.body.classList.toggle("lang-ar", isArabic);
     if (isArabic) {
       langBadge.textContent = "E";
-      headerName.textContent = "طالب تجريبي";
-      sidebarName.textContent = "طالب تجريبي";
-      sidebarFaculty.textContent = "كلية علوم الحاسب (تجريبي)";
-      sidebarYear.textContent = "المستوى التجريبي |";
-      sidebarGreeting.textContent = "تحية تجريبية";
+      headerName.textContent = "Belal Mohamed Ramadan Mohamed";
+      sidebarName.textContent = "Belal Mohamed Ramadan Mohamed";
+      sidebarFaculty.innerHTML = "كلية علوم الحاسب<br />علوم الحاسب";
+      sidebarYear.textContent = "الفرقة الثانية |";
+      sidebarGreeting.textContent = "تحية الجامعة";
       sidebarWelcome.textContent = "أهلاً بك في نموذج الواجهة";
       showToast("تم التبديل إلى العربية");
     } else {
       langBadge.textContent = "ع";
-      headerName.textContent = "Demo Student";
-      sidebarName.textContent = "Demo Student";
-      sidebarFaculty.textContent = "Computer Science (Demo)";
-      sidebarYear.textContent = "Sample Level |";
-      sidebarGreeting.textContent = "Sample Greeting";
-      sidebarWelcome.textContent = "Welcome To The UI Demo";
+      headerName.textContent = "Belal Mohamed Ramadan Mohamed";
+      sidebarName.textContent = "Belal Mohamed Ramadan Mohamed";
+      sidebarFaculty.innerHTML = "Faculty of Computer Science<br />Computer Science";
+      sidebarYear.textContent = "Sophomore |";
+      sidebarGreeting.textContent = "University Greeting";
+      sidebarWelcome.textContent = "Welcome In Your New Portal";
       showToast("Switched to English");
     }
   });
