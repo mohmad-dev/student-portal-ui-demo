@@ -172,8 +172,8 @@ body {
 }
 
 .sidebar-avatar-wrap {
-  width: 64px;
-  height: 76px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   overflow: hidden;
   background-color: #efefef;
@@ -324,42 +324,42 @@ body {
 
 /* Top Logo & Subtitle */
 .brand-block {
-  padding-left: 26px;
+  padding-left: 24px;
 }
 
 .demo-logo-wrap {
-  width: 101px;
-  height: 101px;
-  margin-top: 10px;
+  width: 100px;
+  height: 100px;
+  margin-top: 12px;
   position: relative;
   z-index: 1;
 }
 
 .demo-logo-wrap svg {
   display: block;
-  width: 101px;
-  height: 101px;
+  width: 100px;
+  height: 100px;
 }
 
 .portal-title {
-  margin-top: 14px;
-  margin-left: 5px;
-  font-size: 15.5px;
-  font-weight: 800;
-  color: #777777;
-  letter-spacing: -0.2px;
+  margin-top: 10px;
+  margin-left: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #7C7C7C;
+  letter-spacing: -0.15px;
   line-height: 1.2;
 }
 
 /* Top Red Arabic Notices */
 .notice-section {
   text-align: center;
-  padding: 0 8px;
+  padding: 0 10px;
 }
 
 .quality-survey-link {
   display: inline-block;
-  margin-top: 66px;
+  margin-top: 46px;
   color: var(--notice-red);
   font-size: 18px;
   font-weight: 700;
@@ -372,14 +372,14 @@ body {
 
 .military-notice-link {
   display: block;
-  margin-top: 56px;
+  margin-top: 42px;
   color: var(--notice-red);
-  font-size: 14.8px;
+  font-size: 14.5px;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1.2px;
-  line-height: 1.32;
+  line-height: 1.42;
   text-align: center;
   cursor: pointer;
 }
@@ -394,54 +394,18 @@ body {
    ============================================================================ */
 
 .services-grid {
-  margin-top: 82px;
-  display: flex;
-  flex-direction: column;
-  gap: 45px;
+  margin-top: 52px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+  align-items: start;
+  row-gap: 34px;
+  column-gap: 10px;
+  padding: 0 12px;
 }
 
 .service-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: flex-start;
-  padding-left: 24px;
-  gap: 18px;
-}
-
-/* Row-specific natural spacing replicating inline-block label widths */
-.service-row.row-1 {
-  padding-left: 26px;
-  gap: 24px;
-}
-
-.service-row.row-2 {
-  padding-left: 24px;
-  gap: 18px;
-}
-
-.service-row.row-3 {
-  padding-left: 24px;
-  gap: 19px;
-}
-
-.service-row.row-4 {
-  padding-left: 24px;
-  gap: 20px;
-}
-
-.service-row.row-5 {
-  padding-left: 24px;
-  gap: 14px;
-}
-
-.service-row.row-6 {
-  padding-left: 24px;
-  gap: 35px;
-}
-
-.service-row.row-7 {
-  padding-left: 28px;
-  gap: 16px;
+  display: contents;
 }
 
 .service-tile {
@@ -465,8 +429,8 @@ body {
 }
 
 .tile-icon {
-  width: 72px;
-  height: 72px;
+  width: 74px;
+  height: 74px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -475,8 +439,8 @@ body {
 }
 
 .tile-icon svg {
-  width: 72px;
-  height: 72px;
+  width: 74px;
+  height: 74px;
   display: block;
 }
 
@@ -499,8 +463,8 @@ body {
 }
 
 .tile-label {
-  margin-top: 12px;
-  font-size: 10.5px;
+  margin-top: 8px;
+  font-size: 11px;
   font-weight: 400;
   line-height: 1.25;
   color: var(--link-blue);
@@ -521,8 +485,8 @@ body {
 
 /* Bottom Blue Arabic Notice */
 .bottom-notice-wrap {
-  margin-top: 138px;
-  padding: 0 8px;
+  margin-top: 76px;
+  padding: 0 12px;
   text-align: center;
 }
 
@@ -531,7 +495,7 @@ body {
   color: var(--notice-blue);
   font-size: 13.5px;
   font-weight: 400;
-  line-height: 1.38;
+  line-height: 1.48;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
@@ -545,10 +509,10 @@ body {
 
 /* Footer */
 .portal-footer {
-  margin-top: 58px;
-  padding-bottom: 4px;
+  margin-top: 44px;
+  padding-bottom: 12px;
   text-align: center;
-  font-size: 9px;
+  font-size: 9.5px;
   color: var(--footer-text);
   line-height: 1.65;
 }
@@ -596,15 +560,9 @@ body {
     max-width: 420px;
   }
 
-  .service-row.row-1,
-  .service-row.row-2,
-  .service-row.row-3,
-  .service-row.row-4,
-  .service-row.row-5,
-  .service-row.row-6,
-  .service-row.row-7 {
-    padding-left: 28px;
-    gap: 28px;
+  .services-grid {
+    column-gap: 28px;
+    padding: 0 24px;
   }
 }
 

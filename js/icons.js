@@ -3,24 +3,31 @@
  * Each portal tile icon uses a 72x72 circular viewBox with flat-UI colors and long shadows.
  */
 window.PORTAL_ICONS = {
-  /** Circular generic demo logo (unofficial UI preview) */
+  /** Circular NUB Nahda University official-style portal logo */
   demoLogo: `
-    <svg viewBox="0 0 120 120" width="101" height="101" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Student Portal UI Demo">
-      <circle cx="60" cy="60" r="60" fill="#1E417B"/>
-      <polygon points="60,22 30,36 60,50 90,36" fill="#FFFFFF"/>
-      <path d="M40,42 V53 C40,58 49,61 60,61 C71,61 80,58 80,53 V42 L60,51 Z" fill="#FFFFFF" opacity="0.92"/>
-      <line x1="34" y1="38" x2="34" y2="54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="34" cy="56" r="2.6" fill="#FFFFFF"/>
-      <text x="60" y="79" text-anchor="middle" fill="#FFFFFF"
+    <svg viewBox="0 0 120 120" width="100" height="100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NUB Nahda University Logo">
+      <circle cx="60" cy="60" r="60" fill="#1C3D72"/>
+      <!-- NUB geometric architectural emblem -->
+      <g fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter">
+        <polyline points="29,34 45,22 60,33 75,22 91,34"/>
+        <line x1="25" y1="40" x2="95" y2="40" stroke-width="3"/>
+        <line x1="42" y1="27" x2="42" y2="40" stroke-width="2.6"/>
+        <line x1="60" y1="33" x2="60" y2="40" stroke-width="2.6"/>
+        <line x1="78" y1="27" x2="78" y2="40" stroke-width="2.6"/>
+      </g>
+      <text x="60" y="64" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="19" font-weight="900" letter-spacing="1.4">DEMO</text>
-      <line x1="25" y1="84" x2="95" y2="84" stroke="#FFFFFF" stroke-width="1" opacity="0.85"/>
-      <text x="60" y="93" text-anchor="middle" fill="#FFFFFF"
+            font-size="25" font-weight="900" letter-spacing="1.5">NUB</text>
+      <line x1="23" y1="71" x2="97" y2="71" stroke="#FFFFFF" stroke-width="0.9" opacity="0.85"/>
+      <text x="60" y="81" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="6.8" font-weight="700" letter-spacing="0.8">STUDENT PORTAL UI</text>
-      <text x="60" y="103" text-anchor="middle" fill="#FFFFFF"
+            font-size="7.4" font-weight="700" letter-spacing="0.5">NAHDA UNIVERSITY</text>
+      <text x="60" y="90" text-anchor="middle" fill="#FFFFFF"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="5.6" font-weight="600" letter-spacing="0.7" opacity="0.92">IN BENI SUEF</text>
+      <text x="60" y="101" text-anchor="middle" fill="#FFFFFF"
             font-family="Tahoma, Arial, sans-serif"
-            font-size="6.6" font-weight="700" direction="rtl">نموذج تجريبي غير رسمي</text>
+            font-size="6.4" font-weight="700" direction="rtl">جامعة النهضة - بني سويف</text>
     </svg>
   `,
 

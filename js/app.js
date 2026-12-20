@@ -95,7 +95,7 @@
       sidebarFaculty.innerHTML = "كلية علوم الحاسب<br />علوم الحاسب";
       sidebarYear.textContent = "الفرقة الثانية |";
       sidebarGreeting.textContent = "تحية الجامعة";
-      sidebarWelcome.textContent = "أهلاً بك في نموذج الواجهة";
+      sidebarWelcome.textContent = "أهلاً بك في بوابتك الجديدة";
       showToast("تم التبديل إلى العربية");
     } else {
       langBadge.textContent = "ع";
