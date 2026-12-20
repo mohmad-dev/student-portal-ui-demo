@@ -339,10 +339,12 @@ body {
   z-index: 1;
 }
 
-.demo-logo-wrap svg {
+.demo-logo-wrap svg,
+.nub-logo-img {
   display: block;
   width: 134px;
   height: 134px;
+  object-fit: contain;
 }
 
 .portal-title {
