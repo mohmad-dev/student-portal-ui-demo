@@ -188,6 +188,10 @@ body {
   display: block;
 }
 
+.sidebar-avatar-img {
+  filter: brightness(1.18) contrast(1.02);
+}
+
 .sidebar-name {
   margin-top: 21px;
   font-size: 16px;
@@ -303,9 +307,9 @@ body {
 
 .page-content {
   width: 100%;
-  max-width: 340px;
-  margin: 0 auto;
-  padding-bottom: 10px;
+  max-width: 100%;
+  margin: 0;
+  padding-bottom: 12px;
 }
 
 .demo-banner {
@@ -324,27 +328,27 @@ body {
 
 /* Top Logo & Subtitle */
 .brand-block {
-  padding-left: 24px;
+  padding-left: 16px;
 }
 
 .demo-logo-wrap {
-  width: 100px;
-  height: 100px;
-  margin-top: 12px;
+  width: 104px;
+  height: 104px;
+  margin-top: -4px;
   position: relative;
   z-index: 1;
 }
 
 .demo-logo-wrap svg {
   display: block;
-  width: 100px;
-  height: 100px;
+  width: 104px;
+  height: 104px;
 }
 
 .portal-title {
-  margin-top: 10px;
-  margin-left: 0;
-  font-size: 15px;
+  margin-top: 8px;
+  margin-left: 6px;
+  font-size: 16px;
   font-weight: 700;
   color: #7C7C7C;
   letter-spacing: -0.15px;
@@ -359,9 +363,9 @@ body {
 
 .quality-survey-link {
   display: inline-block;
-  margin-top: 46px;
+  margin-top: 42px;
   color: var(--notice-red);
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -372,14 +376,14 @@ body {
 
 .military-notice-link {
   display: block;
-  margin-top: 42px;
+  margin-top: 38px;
   color: var(--notice-red);
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
   text-decoration-thickness: 1.2px;
-  line-height: 1.42;
+  line-height: 1.38;
   text-align: center;
   cursor: pointer;
 }
@@ -394,18 +398,18 @@ body {
    ============================================================================ */
 
 .services-grid {
-  margin-top: 52px;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  justify-items: center;
-  align-items: start;
-  row-gap: 34px;
-  column-gap: 10px;
-  padding: 0 12px;
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
 }
 
 .service-row {
-  display: contents;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-left: 16px;
+  gap: 16px;
 }
 
 .service-tile {
@@ -416,6 +420,7 @@ body {
   text-decoration: none;
   cursor: pointer;
   flex-shrink: 0;
+  min-width: 110px;
   transition: transform 0.14s ease, opacity 0.14s ease;
 }
 
@@ -429,8 +434,8 @@ body {
 }
 
 .tile-icon {
-  width: 74px;
-  height: 74px;
+  width: 78px;
+  height: 78px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -439,8 +444,8 @@ body {
 }
 
 .tile-icon svg {
-  width: 74px;
-  height: 74px;
+  width: 78px;
+  height: 78px;
   display: block;
 }
 
@@ -455,16 +460,16 @@ body {
 
 .tile-icon.qr-icon svg,
 .tile-icon.qr-icon img {
-  width: 64px;
-  height: 64px;
+  width: 70px;
+  height: 70px;
   object-fit: contain;
   display: block;
   mix-blend-mode: multiply;
 }
 
 .tile-label {
-  margin-top: 8px;
-  font-size: 11px;
+  margin-top: 6px;
+  font-size: 11.5px;
   font-weight: 400;
   line-height: 1.25;
   color: var(--link-blue);
@@ -558,11 +563,12 @@ body {
 @media (min-width: 480px) {
   .page-content {
     max-width: 420px;
+    margin: 0 auto;
   }
 
-  .services-grid {
-    column-gap: 28px;
-    padding: 0 24px;
+  .service-row {
+    padding-left: 26px;
+    gap: 32px;
   }
 }
 

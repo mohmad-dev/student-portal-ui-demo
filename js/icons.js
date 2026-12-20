@@ -5,29 +5,29 @@
 window.PORTAL_ICONS = {
   /** Circular NUB Nahda University official-style portal logo */
   demoLogo: `
-    <svg viewBox="0 0 120 120" width="100" height="100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NUB Nahda University Logo">
-      <circle cx="60" cy="60" r="60" fill="#1C3D72"/>
+    <svg viewBox="0 0 120 120" width="104" height="104" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NUB Nahda University Logo">
+      <circle cx="60" cy="60" r="60" fill="#1A3B6E"/>
       <!-- NUB geometric architectural emblem -->
-      <g fill="none" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="square" stroke-linejoin="miter">
-        <polyline points="29,34 45,22 60,33 75,22 91,34"/>
-        <line x1="25" y1="40" x2="95" y2="40" stroke-width="3"/>
-        <line x1="42" y1="27" x2="42" y2="40" stroke-width="2.6"/>
-        <line x1="60" y1="33" x2="60" y2="40" stroke-width="2.6"/>
-        <line x1="78" y1="27" x2="78" y2="40" stroke-width="2.6"/>
+      <g fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter">
+        <polyline points="26,35 44,21 60,33 76,21 94,35"/>
+        <line x1="22" y1="41" x2="98" y2="41" stroke-width="2.8"/>
+        <line x1="40" y1="26" x2="40" y2="41" stroke-width="2.4"/>
+        <line x1="60" y1="33" x2="60" y2="41" stroke-width="2.4"/>
+        <line x1="80" y1="26" x2="80" y2="41" stroke-width="2.4"/>
       </g>
-      <text x="60" y="64" text-anchor="middle" fill="#FFFFFF"
+      <text x="60" y="65" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="25" font-weight="900" letter-spacing="1.5">NUB</text>
-      <line x1="23" y1="71" x2="97" y2="71" stroke="#FFFFFF" stroke-width="0.9" opacity="0.85"/>
+            font-size="26" font-weight="900" letter-spacing="1.6">NUB</text>
+      <line x1="22" y1="71" x2="98" y2="71" stroke="#FFFFFF" stroke-width="0.8" opacity="0.85"/>
       <text x="60" y="81" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="7.4" font-weight="700" letter-spacing="0.5">NAHDA UNIVERSITY</text>
-      <text x="60" y="90" text-anchor="middle" fill="#FFFFFF"
+            font-size="7.6" font-weight="700" letter-spacing="0.4">NAHDA UNIVERSITY</text>
+      <text x="60" y="89" text-anchor="middle" fill="#FFFFFF"
             font-family="Arial, Helvetica, sans-serif"
-            font-size="5.6" font-weight="600" letter-spacing="0.7" opacity="0.92">IN BENI SUEF</text>
-      <text x="60" y="101" text-anchor="middle" fill="#FFFFFF"
+            font-size="5.5" font-weight="600" letter-spacing="1.1" opacity="0.9">IN BENI SUEF</text>
+      <text x="60" y="99" text-anchor="middle" fill="#FFFFFF"
             font-family="Tahoma, Arial, sans-serif"
-            font-size="6.4" font-weight="700" direction="rtl">جامعة النهضة - بني سويف</text>
+            font-size="6.4" font-weight="700" direction="rtl">جامعة النهضة • بني سويف</text>
     </svg>
   `,
 
